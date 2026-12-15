@@ -5,7 +5,11 @@ covers, and where its material comes from.
 
 **Status (2026-12-15):** the Starlight site is set up here, with a page for
 each ★ (plus Languages and Plan, which the Admin's "?" links need), each
-marked "Not written yet". Not yet in git or on Netlify.
+marked "Not written yet". In git (local only); not on Netlify yet.
+
+**Drafted (2026-12-15), for Halsey to edit:** Publishing (video page),
+Use your own web address, Go back to an earlier version, and Test site,
+live site and versions. All seven video pages show their video.
 
 **Who it's for:** the people who build and run projects in the Admin.
 Participants get help inside the web app (its Help and Info buttons);
@@ -169,13 +173,19 @@ seven videos.
 ## Decided (Halsey, 2026-12-15)
 
 - **Address:** help.roundware.app.
+- **Videos:** self-hosted MP4 with captions, no third-party player
+  (Halsey, 2026-12-15). `tools/videos.mjs` copies each render in with
+  WebVTT captions and a poster; `src/components/Video.astro` plays it.
+  Where the files are served from is still to decide (below).
 - **Tool:** Starlight (Astro's docs theme; MIT, as are Astro and its
   search, Pagefind). Markdown files, a sidebar and search built in, on
   Netlify.
 
 ## To decide
 
-- **Videos:** self-hosted MP4 with captions (no tracking), or YouTube
-  (easier, findable, but its player tracks viewers).
 - **Screenshots:** taken by the same scripts as the videos, so they can be
   retaken when a screen changes.
+- **Where the video files live:** about 120 MB for the seven. In this
+  repository (simplest, served by Netlify; every re-render adds to git's
+  history) or in storage beside it (a bucket, with `VIDEO_BASE` in
+  `Video.astro` pointing there).

@@ -19,3 +19,6 @@ pnpm-debug.log*
 
 # macOS-specific files
 .DS_Store
+
+# Tutorial videos, copied in by tools/videos.mjs (where they are hosted is still to decide)
+public/videos/

@@ -1,0 +1,77 @@
+---
+title: "Publishing"
+description: "Trying your project in Test App, then putting it online with Publish."
+---
+
+import Video from "../../../components/Video.astro";
+import { Steps } from "@astrojs/starlight/components";
+
+<Video slug="publishing" title="Video 7: Publishing" />
+
+When your project is ready to try, two pages under **Launch** in the menu
+take it from the Admin to the web: **Test App** and **Publish**.
+
+## Try it in Test App
+
+**Test App** shows your project's app with every change you've saved. Use it
+as a participant would: listen, move around the map, and record.
+
+A recording you make here is marked as a test. It shows only on the test site
+and in Contributions, sends no notifications, and you can delete it later
+from Publish.
+
+## Publish it
+
+<Steps>
+
+1. Open **Publish**.
+2. Under **Web address**, type a subdomain: the part before `.roundware.app`.
+   It can use lowercase letters, numbers and hyphens, 3 to 59 of them, and
+   can't already be taken.
+3. Press **Publish**.
+
+</Steps>
+
+Your project now has two addresses:
+
+| | Address | Shows |
+| --- | --- | --- |
+| **Live site** | `your-name.roundware.app` | Your project as it was the last time you updated the live site. This is the one to give participants. |
+| **Test site** | `your-name-dev.roundware.app` | Your project as you're editing it, every change at once. |
+
+[Test site, live site and versions](/concepts/test-and-live/) explains how the
+two work together.
+
+## Put your changes live
+
+Changes you save in the Admin show on the test site right away, but not on
+the live site. When you've tried them on the test site and you're happy, press
+**Update live site** on Publish. The live site can take up to 5 minutes to
+show the update.
+
+Each update is saved as a version, which you can go back to. See
+[Go back to an earlier version](/guides/versions/).
+
+## Trying content before it's released
+
+By default, the test site shows the same contributions and speakers as the
+live site. To try content before participants can hear it, turn on **Test
+site shows unreleased content**. The test site then also plays held
+contributions and inactive speakers. The live site never shows them.
+
+Anyone with the test site's link can then hear held recordings, including
+ones waiting for moderation.
+
+## More on Publish
+
+- **Custom URL:** on a paid plan, your live site can also answer at an
+  address of your own, like `stories.mypodcast.org`. See
+  [Use your own web address](/guides/custom-url/).
+- **Advanced → Versions:** every version of your live site, to name, make
+  live again, or delete. See [Go back to an earlier version](/guides/versions/).
+- **Advanced → Recording embed:** a recorder for your project that you can put
+  on another website. See [Put a recorder on another website](/guides/embed/).
+- **Taking a site offline:** each site has its own switch on Publish. Off,
+  the live site shows “Back soon” and the test site shows “Not available”,
+  and the project keeps its address. **Unpublish** is different: it takes
+  both sites down and gives up the address, so another project could take it.
