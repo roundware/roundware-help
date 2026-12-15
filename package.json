@@ -1,0 +1,20 @@
+{
+  "name": "roundware-help",
+  "private": true,
+  "description": "help.roundware.app: user help for the Roundware Admin",
+  "type": "module",
+  "scripts": {
+    "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev --port 4330",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview --port 4330",
+    "astro": "ASTRO_TELEMETRY_DISABLED=1 astro"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "0.43.3",
+    "astro": "7.5.2",
+    "sharp": "0.35.3"
+  }
+}

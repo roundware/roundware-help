@@ -1,0 +1,11 @@
+/* Roundware's blues, as on roundware.app. */
+:root {
+  --sl-color-accent-low: #10294a;
+  --sl-color-accent: #5b9be0;
+  --sl-color-accent-high: #c6dcf5;
+}
+:root[data-theme="light"] {
+  --sl-color-accent-low: #d4e4f7;
+  --sl-color-accent: #1976d2;
+  --sl-color-accent-high: #0d3c6e;
+}
