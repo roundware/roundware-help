@@ -20,5 +20,5 @@ pnpm-debug.log*
 # macOS-specific files
 .DS_Store
 
-# Tutorial videos, copied in by tools/videos.mjs (where they are hosted is still to decide)
-public/videos/
+# The tutorial videos' MP4s are served from the roundware-saas Space (tools/videos.mjs)
+public/videos/*.mp4

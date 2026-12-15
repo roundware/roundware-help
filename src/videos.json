@@ -1,0 +1,30 @@
+{
+  "finding-your-way-around": {
+    "file": "finding-your-way-around-c44a15c1.mp4",
+    "render": "01-finding-your-way-around-new-mic"
+  },
+  "creating-your-first-project": {
+    "file": "creating-your-first-project-028c68ab.mp4",
+    "render": "02-creating-your-first-project-new-mic"
+  },
+  "tags-filters-and-menus": {
+    "file": "tags-filters-and-menus-835f3f08.mp4",
+    "render": "03-tags-filters-and-menus-new-mic"
+  },
+  "managing-contributions": {
+    "file": "managing-contributions-97f7f345.mp4",
+    "render": "04-managing-contributions-new-mic"
+  },
+  "playback": {
+    "file": "playback-ceb03f23.mp4",
+    "render": "05-playback-first-try"
+  },
+  "look-and-feel": {
+    "file": "look-and-feel-86524bb0.mp4",
+    "render": "06-look-and-feel-first-try"
+  },
+  "publishing": {
+    "file": "publishing-a1b233d5.mp4",
+    "render": "07-publishing-first-try"
+  }
+}

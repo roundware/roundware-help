@@ -1,0 +1,251 @@
+WEBVTT
+
+1
+00:00:00.667 --> 00:00:04.007
+Okay, welcome back to the
+Roundware tutorial videos.
+
+2
+00:00:04.007 --> 00:00:08.407
+In this video we are going to make a project
+from scratch using the built-in wizard.
+
+3
+00:00:08.407 --> 00:00:10.447
+By the end of this video
+we'll have created a new
+
+4
+00:00:10.447 --> 00:00:13.537
+project and it will be ready
+for its first recordings.
+
+5
+00:00:14.639 --> 00:00:18.979
+To enter the wizard, first select
+New Project from the drop-down menu.
+
+6
+00:00:18.979 --> 00:00:21.419
+The wizard will walk you
+through all the basic
+
+7
+00:00:21.419 --> 00:00:24.359
+steps of setting up a
+project, one step at a time.
+
+8
+00:00:24.359 --> 00:00:26.539
+You can always change
+these settings later,
+
+9
+00:00:26.539 --> 00:00:28.799
+but this will get all the basics in place.
+
+10
+00:00:28.799 --> 00:00:31.859
+You can move back and forth between
+the steps while using the wizard,
+
+11
+00:00:31.859 --> 00:00:35.985
+and nothing is saved until you
+click Create Project at the end.
+
+12
+00:00:36.591 --> 00:00:39.271
+First, you have to select a template.
+
+13
+00:00:39.271 --> 00:00:44.151
+We have several options to choose from for
+different types of Roundware projects.
+
+14
+00:00:44.151 --> 00:00:46.431
+Choose Standard if you're not sure.
+
+15
+00:00:46.431 --> 00:00:50.531
+We'll use Sound Walk here, which supports
+a project for people to walk around
+
+16
+00:00:50.531 --> 00:00:54.391
+a route and hear recordings based on
+where they're located along that route.
+
+17
+00:00:54.391 --> 00:00:57.091
+Again, nothing here is final,
+you can change it all later.
+
+18
+00:00:57.091 --> 00:00:59.976
+This is just to give you
+a baseline to start from.
+
+19
+00:01:01.077 --> 00:01:04.737
+All right, first give your project
+a name and a short description.
+
+20
+00:01:04.737 --> 00:01:08.417
+Select where you want the project to
+be located physically in the world.
+
+21
+00:01:08.417 --> 00:01:10.937
+Then choose which languages
+you are going to offer.
+
+22
+00:01:10.937 --> 00:01:14.037
+You can always add more later,
+but choose them here now.
+
+23
+00:01:14.037 --> 00:01:18.337
+Then decide whether the project is only for
+listening to audio or if you want people
+
+24
+00:01:18.337 --> 00:01:22.217
+to be able to contribute to the project
+as well by making their own recordings.
+
+25
+00:01:22.217 --> 00:01:24.637
+The listening radius
+determines how close a
+
+26
+00:01:24.637 --> 00:01:27.331
+listener needs to be in
+order to hear a recording.
+
+27
+00:01:28.190 --> 00:01:32.950
+Playback determines how recordings are
+chosen and mixed as people listen to them.
+
+28
+00:01:32.950 --> 00:01:35.750
+Generally, the defaults work
+well for most projects.
+
+29
+00:01:35.750 --> 00:01:38.120
+We'll talk about this
+more in a later video.
+
+30
+00:01:38.970 --> 00:01:42.150
+Tags are metadata for the
+recordings, and they are grouped
+
+31
+00:01:42.150 --> 00:01:46.250
+into categories such as Kind
+of Sound, Mood, and others.
+
+32
+00:01:46.250 --> 00:01:51.370
+Each tag has text for the participants to
+see and a short name for you in the Admin.
+
+33
+00:01:51.370 --> 00:01:54.310
+The Sound Walk template starts
+you with a few options.
+
+34
+00:01:54.310 --> 00:01:57.249
+You can edit them or add
+your own at any time.
+
+35
+00:01:57.851 --> 00:02:01.651
+Filters & Menus is where you determine
+which tags you want to allow
+
+36
+00:02:01.651 --> 00:02:05.411
+users to use to filter what they're
+hearing, as well as which ones
+
+37
+00:02:05.411 --> 00:02:08.871
+you want to allow participants to
+tag their own recordings with.
+
+38
+00:02:08.871 --> 00:02:13.159
+The next video goes into tags and
+filters and menus in much more detail.
+
+39
+00:02:14.011 --> 00:02:18.331
+Speakers allow you to create a layer
+of continuous audio that plays
+
+40
+00:02:18.331 --> 00:02:22.731
+beneath the contributions and is
+specific to a certain geographic region.
+
+41
+00:02:22.731 --> 00:02:26.711
+Often it's ambient music or field
+recordings or something like that.
+
+42
+00:02:26.711 --> 00:02:30.371
+You can create those here
+or skip and add them later.
+
+43
+00:02:30.371 --> 00:02:32.041
+We're going to skip them for now.
+
+44
+00:02:32.891 --> 00:02:35.791
+Alright, we're now ready
+to create the project.
+
+45
+00:02:35.791 --> 00:02:38.611
+Click the Create Project
+button and you will see all
+
+46
+00:02:38.611 --> 00:02:41.291
+of the different parts of
+the project being created.
+
+47
+00:02:41.291 --> 00:02:44.851
+And then you'll be shown a series of next
+steps that you can take to flesh out
+
+48
+00:02:44.851 --> 00:02:48.681
+your project, change the look and feel,
+and publish it when you are ready.
+
+49
+00:02:49.535 --> 00:02:50.955
+That's it for this video.
+
+50
+00:02:50.955 --> 00:02:54.215
+In the next one we'll talk
+about tags, filters, and menus,
+
+51
+00:02:54.215 --> 00:02:57.525
+and how they shape what people
+hear and the experience they have.

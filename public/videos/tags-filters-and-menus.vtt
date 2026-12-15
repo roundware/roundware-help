@@ -1,0 +1,250 @@
+WEBVTT
+
+1
+00:00:00.290 --> 00:00:01.450
+Hello!
+
+2
+00:00:01.450 --> 00:00:04.630
+In this video we're going to
+dive into Roundware tags.
+
+3
+00:00:04.630 --> 00:00:08.730
+Tags are custom metadata that
+add context to your content.
+
+4
+00:00:08.730 --> 00:00:12.410
+For example, a tag could specify
+the question a participant
+
+5
+00:00:12.410 --> 00:00:16.050
+is responding to or an
+age range of the speaker.
+
+6
+00:00:16.050 --> 00:00:18.530
+This would then allow
+playback to be filtered
+
+7
+00:00:18.530 --> 00:00:21.670
+to say adults responding to question 3.
+
+8
+00:00:21.670 --> 00:00:24.050
+We'll proceed with the
+Sound Walk project we
+
+9
+00:00:24.050 --> 00:00:26.391
+created in the last video
+to demonstrate this.
+
+10
+00:00:26.995 --> 00:00:31.195
+One more point about tags is that
+they are grouped into categories.
+
+11
+00:00:31.195 --> 00:00:35.799
+In this project we have Mood and
+Kind of Sound as categories.
+
+12
+00:00:36.676 --> 00:00:39.736
+Questions, or prompts, are
+at the heart of Roundware.
+
+13
+00:00:39.736 --> 00:00:43.856
+They're what you ask participants
+to respond to when they record.
+
+14
+00:00:43.856 --> 00:00:47.816
+This project doesn't have any yet, so
+we'll add a category for them first.
+
+15
+00:00:47.816 --> 00:00:50.116
+Categories are made here under Advanced,
+
+16
+00:00:50.116 --> 00:00:53.226
+and they're shared by all
+your organization's projects.
+
+17
+00:00:54.235 --> 00:00:58.815
+Now we can add some tags to
+this new Question category.
+
+18
+00:00:58.815 --> 00:01:01.975
+So back in the Tags tab, click Create.
+
+19
+00:01:01.975 --> 00:01:04.955
+A brand new category isn't
+on the project's list yet,
+
+20
+00:01:04.955 --> 00:01:08.795
+so turn on Show all of your
+organization's categories first.
+
+21
+00:01:08.795 --> 00:01:12.555
+Choose Question, then write the
+question as participants will see it,
+
+22
+00:01:12.555 --> 00:01:14.895
+and choose a short name for yourself.
+
+23
+00:01:14.895 --> 00:01:16.665
+I'll add a couple more here.
+
+24
+00:01:18.351 --> 00:01:22.151
+Filters & Menus is where you
+decide which project tags are
+
+25
+00:01:22.151 --> 00:01:25.431
+shown to participants in
+different places within your app.
+
+26
+00:01:25.431 --> 00:01:27.231
+We'll do Speak first.
+
+27
+00:01:27.231 --> 00:01:30.011
+This lets us choose tags
+which we want participants
+
+28
+00:01:30.011 --> 00:01:32.671
+to select from prior to
+making their recordings.
+
+29
+00:01:32.671 --> 00:01:36.111
+There's a handy preview to show you
+what it will look like in the app,
+
+30
+00:01:36.111 --> 00:01:38.591
+and this updates as you fill things in.
+
+31
+00:01:38.591 --> 00:01:41.931
+Add the Question category
+here, and its tags become the
+
+32
+00:01:41.931 --> 00:01:44.771
+default choices, but you can
+edit these however you wish.
+
+33
+00:01:44.771 --> 00:01:47.811
+Then give it a heading to
+guide the participant.
+
+34
+00:01:47.811 --> 00:01:49.481
+Changes save as you go.
+
+35
+00:01:50.583 --> 00:01:54.123
+If you add multiple categories,
+participants will be required
+
+36
+00:01:54.123 --> 00:01:57.523
+to select one tag from each
+category before recording.
+
+37
+00:01:57.523 --> 00:02:00.343
+Typically for speak tags, it
+is best to only allow one
+
+38
+00:02:00.343 --> 00:02:03.263
+selection per category, but there
+is an option to allow more.
+
+39
+00:02:03.263 --> 00:02:07.523
+You can untick any tags if you want to stop
+offering them, but this doesn't delete
+
+40
+00:02:07.523 --> 00:02:11.591
+the tag and it doesn't change any of the
+recordings already tagged with this tag.
+
+41
+00:02:12.192 --> 00:02:15.452
+The Listen tab lets us
+choose the tags to make
+
+42
+00:02:15.452 --> 00:02:18.532
+available for filtering
+what a participant hears.
+
+43
+00:02:18.532 --> 00:02:21.412
+Besides tags, listeners
+can optionally filter by
+
+44
+00:02:21.412 --> 00:02:24.672
+date and by words in a
+recording's description.
+
+45
+00:02:24.672 --> 00:02:26.852
+Let's add Question here
+too, so listeners can
+
+46
+00:02:26.852 --> 00:02:29.292
+choose which question's responses to hear.
+
+47
+00:02:29.292 --> 00:02:33.652
+Typically you'll want all tags starred
+such that all content plays prior
+
+48
+00:02:33.652 --> 00:02:37.602
+to any participant filtering, but
+you can change these defaults here.
+
+49
+00:02:38.723 --> 00:02:43.303
+Alright, so again, tags are metadata
+for recordings, and filters and menus
+
+50
+00:02:43.303 --> 00:02:47.083
+decide where people see them and how
+they can be used within the app.
+
+51
+00:02:47.083 --> 00:02:48.863
+In the next video, we will dive into
+
+52
+00:02:48.863 --> 00:02:51.389
+contributions themselves
+and how to manage them.

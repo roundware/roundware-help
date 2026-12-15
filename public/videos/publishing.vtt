@@ -1,0 +1,200 @@
+WEBVTT
+
+1
+00:00:00.520 --> 00:00:01.520
+Welcome!
+
+2
+00:00:01.220 --> 00:00:05.118
+In this video we will go over testing your
+app and then publishing it to the web.
+
+3
+00:00:05.718 --> 00:00:10.998
+The Test App tab shows your app with all
+the most recent changes and updates.
+
+4
+00:00:10.998 --> 00:00:13.738
+You can use it like any participant would,
+
+5
+00:00:13.738 --> 00:00:16.778
+listening, navigating
+the map, then recording.
+
+6
+00:00:16.778 --> 00:00:18.838
+If you do make a recording, don't worry,
+
+7
+00:00:18.838 --> 00:00:21.707
+it will be tagged as a test
+and you can delete it later.
+
+8
+00:00:22.560 --> 00:00:27.620
+Roundware apps by default publish
+to a subdomain on roundware.app.
+
+9
+00:00:27.620 --> 00:00:31.980
+You can choose any subdomain you want
+as long as it isn't already taken.
+
+10
+00:00:31.980 --> 00:00:34.740
+Pressing Publish puts
+your app online at the
+
+11
+00:00:34.740 --> 00:00:38.500
+specified subdomain as well as a dev URL.
+
+12
+00:00:38.500 --> 00:00:42.240
+The live site is for participants,
+and the test site with
+
+13
+00:00:42.240 --> 00:00:46.620
+the -dev suffix on the subdomain
+name allows you to test
+
+14
+00:00:46.620 --> 00:00:49.810
+updates to your app prior to
+releasing them to participants.
+
+15
+00:00:50.409 --> 00:00:54.189
+By default, the test site
+and the live site show the
+
+16
+00:00:54.189 --> 00:00:57.669
+same content, the same
+contributions and speakers.
+
+17
+00:00:57.669 --> 00:01:01.549
+If you want to load and test
+content prior to it going live
+
+18
+00:01:01.549 --> 00:01:04.449
+for participants, you can
+use this toggle to include
+
+19
+00:01:04.449 --> 00:01:08.334
+held contributions and inactive
+speakers on your dev site.
+
+20
+00:01:08.934 --> 00:01:11.674
+All changes in the admin
+will go live on the
+
+21
+00:01:11.674 --> 00:01:15.074
+test site right away, but
+not on the live site.
+
+22
+00:01:15.074 --> 00:01:17.634
+When you're happy with the changes
+and you've tested everything
+
+23
+00:01:17.634 --> 00:01:20.874
+to your satisfaction, you
+can click Update live site
+
+24
+00:01:20.874 --> 00:01:24.675
+and those changes will migrate
+over to the production site.
+
+25
+00:01:25.526 --> 00:01:29.386
+If you want to use your own
+subdomain, you can enter that here.
+
+26
+00:01:29.386 --> 00:01:32.906
+When you hit return, you'll
+see the DNS data you'll need
+
+27
+00:01:32.906 --> 00:01:36.886
+to add to your registrar to
+get it all set up properly.
+
+28
+00:01:37.006 --> 00:01:40.166
+Moving down to Advanced,
+you can see that there's a
+
+29
+00:01:40.166 --> 00:01:42.886
+list of versions of the app
+that you have published.
+
+30
+00:01:42.886 --> 00:01:45.806
+And below that, I'm not going
+to really get into this now,
+
+31
+00:01:45.806 --> 00:01:48.766
+but there is an embeddable
+widget for recording content
+
+32
+00:01:48.766 --> 00:01:52.096
+into a Roundware project, and
+you can set that all up here.
+
+33
+00:01:52.948 --> 00:01:54.348
+All right, congratulations.
+
+34
+00:01:54.348 --> 00:01:56.628
+You have made it to the end of this video
+
+35
+00:01:56.628 --> 00:02:00.428
+series of the basics of
+the Roundware Admin.
+
+36
+00:02:00.428 --> 00:02:04.608
+And we've gone through how to navigate
+the admin, how to create your first
+
+37
+00:02:04.608 --> 00:02:09.928
+project with a wizard template, how
+to put in some metadata and manage
+
+38
+00:02:09.928 --> 00:02:13.728
+your contributions, how to sculpt
+the playback, the audio playback,
+
+39
+00:02:13.728 --> 00:02:18.308
+how that works, and how your app will
+look and feel, and then finally in
+
+40
+00:02:18.308 --> 00:02:23.108
+this video how to get it online for
+your participants to interact with.
+
+41
+00:02:23.108 --> 00:02:28.098
+I hope that you have learned a
+lot here and I hope you have fun.

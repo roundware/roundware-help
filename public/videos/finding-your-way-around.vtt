@@ -1,0 +1,183 @@
+WEBVTT
+
+1
+00:00:00.271 --> 00:00:02.871
+Hello and welcome to Roundware.
+
+2
+00:00:02.871 --> 00:00:06.051
+My name is Halsey and I'm an
+artist and the creator of
+
+3
+00:00:06.051 --> 00:00:09.686
+Roundware and I'm here to give
+you a quick tour of the Admin.
+
+4
+00:00:10.288 --> 00:00:15.850
+The first step is to log in and then you
+will see your organization's dashboard.
+
+5
+00:00:16.452 --> 00:00:20.932
+You can have multiple projects
+within your Roundware organization.
+
+6
+00:00:20.932 --> 00:00:24.827
+Use this dropdown to select the
+project that you want to open.
+
+7
+00:00:25.428 --> 00:00:30.288
+The sidebar menu is organized
+into a few high-level sections.
+
+8
+00:00:30.288 --> 00:00:33.068
+The first one here is called Content,
+
+9
+00:00:33.068 --> 00:00:37.068
+and this is where all of your audio
+and other media content lives.
+
+10
+00:00:37.068 --> 00:00:40.788
+The contributions are typically
+point source audio that is recorded
+
+11
+00:00:40.788 --> 00:00:44.408
+by people who have contributed to
+your project or recordings you
+
+12
+00:00:44.408 --> 00:00:48.648
+have made and placed geographically,
+which I'll show you later.
+
+13
+00:00:48.648 --> 00:00:51.468
+There's a filterable list
+of contributions and also
+
+14
+00:00:51.468 --> 00:00:53.668
+a map so you can find them
+in two different ways.
+
+15
+00:00:53.668 --> 00:00:58.288
+The speakers are sounds that are
+tied to larger shapes on a map.
+
+16
+00:00:58.288 --> 00:01:01.688
+Typically they are background music
+or some kind of ambient layer
+
+17
+00:01:01.688 --> 00:01:04.975
+that is playing while listeners
+wander through that region.
+
+18
+00:01:05.577 --> 00:01:08.277
+The next tab is the Design section.
+
+19
+00:01:08.277 --> 00:01:11.897
+This is where you shape the
+experience for your participants.
+
+20
+00:01:11.897 --> 00:01:16.557
+The Look and Feel tab lets you set colors,
+logos, other graphics within the app.
+
+21
+00:01:16.557 --> 00:01:21.057
+App Copy is where you can set what copy is
+displayed and set up different languages.
+
+22
+00:01:21.057 --> 00:01:24.097
+The Playback Settings determine
+how recordings are mixed together
+
+23
+00:01:24.097 --> 00:01:27.537
+as people listen and wander
+throughout an activated area.
+
+24
+00:01:27.537 --> 00:01:31.617
+Tags and Filters and Menus is where
+you set what metadata you want
+
+25
+00:01:31.617 --> 00:01:35.917
+to assign to audio content to
+allow for filtering of that audio.
+
+26
+00:01:36.237 --> 00:01:39.257
+Project Settings lets you set
+some basic information about the
+
+27
+00:01:39.257 --> 00:01:44.048
+project and the behavior, such
+as project name, location, etc.
+
+28
+00:01:44.899 --> 00:01:47.659
+Next, we have the Launch tab,
+which includes a preview
+
+29
+00:01:47.659 --> 00:01:50.219
+so that you can see what your
+app is going to look like.
+
+30
+00:01:50.219 --> 00:01:53.569
+And then when it all looks right,
+you can publish it online.
+
+31
+00:01:54.261 --> 00:01:58.521
+The Activity tab has some
+information and data about what your
+
+32
+00:01:58.521 --> 00:02:02.841
+participants have done using your
+app, what they've listened to, etc.
+
+33
+00:02:02.841 --> 00:02:06.641
+The Organization tab lets you manage
+your team, invite collaborators,
+
+34
+00:02:06.641 --> 00:02:12.491
+choose what access collaborators have, and you
+can look at your plans, see your usage, etc.
+
+35
+00:02:13.492 --> 00:02:16.752
+So, that's the lay of the land
+with the Admin from a high level.
+
+36
+00:02:16.752 --> 00:02:19.692
+In the next video, we will walk
+through creating a new project
+
+37
+00:02:19.692 --> 00:02:23.430
+from scratch and getting it
+ready for its first recordings.

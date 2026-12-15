@@ -176,7 +176,8 @@ seven videos.
 - **Videos:** self-hosted MP4 with captions, no third-party player
   (Halsey, 2026-12-15). `tools/videos.mjs` copies each render in with
   WebVTT captions and a poster; `src/components/Video.astro` plays it.
-  Where the files are served from is still to decide (below).
+  The MP4s are served from the `roundware-saas` Space's CDN, under
+  `help/videos/` (Halsey, 2026-12-15); captions and posters from this site.
 - **Tool:** Starlight (Astro's docs theme; MIT, as are Astro and its
   search, Pagefind). Markdown files, a sidebar and search built in, on
   Netlify.
@@ -185,7 +186,3 @@ seven videos.
 
 - **Screenshots:** taken by the same scripts as the videos, so they can be
   retaken when a screen changes.
-- **Where the video files live:** about 120 MB for the seven. In this
-  repository (simplest, served by Netlify; every re-render adds to git's
-  history) or in storage beside it (a bucket, with `VIDEO_BASE` in
-  `Video.astro` pointing there).
