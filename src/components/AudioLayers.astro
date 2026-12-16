@@ -32,7 +32,7 @@ const STEPS = [
 ];
 ---
 
-<figure class="al" data-audio-layers data-step="contributions">
+<figure class="al not-content" data-audio-layers data-step="contributions">
   <div class="al-scene">
     <svg viewBox="0 0 1440 760" role="img" aria-labelledby="al-text">
       <defs>
@@ -149,12 +149,14 @@ const STEPS = [
   .al:not([data-step="contributions"]) .al-tag.s,
   .al[data-step="border"] .al-tag.a { opacity: 1; transform: none; transition-delay: 500ms; }
 
-  .al-controls { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
-  .al-controls button { font: inherit; font-size: var(--sl-text-sm); padding: 0.35rem 0.9rem; cursor: pointer;
+  /* not-content keeps Starlight's text styles (such as the space it puts
+     between neighbors) off the figure; margins here are its own. */
+  .al-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.75rem; }
+  .al-controls button { margin: 0; font: inherit; font-size: var(--sl-text-sm); padding: 0.35rem 0.9rem; cursor: pointer;
     border-radius: 999px; border: 1px solid var(--sl-color-gray-4); background: transparent; color: var(--sl-color-white); }
   .al-controls button[aria-pressed="true"] { background: var(--sl-color-accent); border-color: var(--sl-color-accent);
     color: var(--sl-color-black); }
-  .al figcaption { margin-top: 0.5rem; color: var(--sl-color-gray-2); }
+  .al figcaption { margin-top: 0.5rem; color: var(--sl-color-gray-2); line-height: var(--sl-line-height); }
 
   @media (prefers-reduced-motion: reduce) {
     .al *, .al-pin { animation: none !important; transition: none !important; }
