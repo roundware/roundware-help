@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev --port 4330",
-    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build && node tools/csp.mjs",
     "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview --port 4330",
     "astro": "ASTRO_TELEMETRY_DISABLED=1 astro"
   },
