@@ -21,6 +21,11 @@ Contributions and speakers is now Audio types (/concepts/audio-types; the old
 address redirects), with video 5's two-kinds-of-audio scene as a live,
 step-through animation (src/components/AudioLayers.astro).
 
+**Drafted (2026-12-17), for Halsey to edit:** the five remaining ★ guides:
+Add many contributions at once, Hear about new contributions, Put a recorder
+on another website, Invite your team, and Your plan and its limits. Every ★
+page now has text; the guides without a ★ come later.
+
 **Who it's for:** the people who build and run projects in the Admin.
 Participants get help inside the web app (its Help and Info buttons);
 developers get the API docs, linked from here.
