@@ -22,3 +22,6 @@ pnpm-debug.log*
 
 # The tutorial videos' MP4s are served from the roundware-saas Space (tools/videos.mjs)
 public/videos/*.mp4
+
+# Renamed MP4s for uploading to the Space by hand (tools/videos.mjs layout)
+to-upload/
