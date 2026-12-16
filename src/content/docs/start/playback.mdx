@@ -7,7 +7,87 @@ import Video from "../../../components/Video.astro";
 
 <Video slug="playback" title={"Video 5: Playback"} />
 
-:::note[Text version not written yet]
-A short text version of the video goes here, with a few screenshots, and
-“More detail” for what the video skipped.
-:::
+Roundware was first made for sound art, so there are many ways to shape what
+your participants hear. This page covers the basics.
+
+## Two kinds of audio
+
+- **Contributions** are short pieces of audio tied to a point on the map.
+  They play in the mix when a listener is near them. Usually they're voices.
+- **Speakers** are a continuous layer of audio beneath the contributions,
+  tied to an area of the map. Usually they're ambient music or other sound
+  design.
+
+See [Contributions and speakers](/concepts/contributions-and-speakers/) for
+more on how each is heard.
+
+## Speakers
+
+A speaker is an audio file and a shape drawn on the map, which sets where
+the audio can be heard. The audio fades out toward the edge of the shape.
+
+All of a project's speakers are shown together on one map in **Speakers**,
+and you can edit them in place. Click the play button to hear a speaker's
+audio.
+
+- **Audio:** upload a file from your computer, record it right in the Admin,
+  or give the address (URI) of an audio file that's publicly available
+  online.
+- **Plays everywhere:** tick this if you'd like a speaker to play everywhere
+  rather than inside a shape.
+- **Volume Range:** the loudest the speaker plays inside the shape, and the
+  quietest it gets at the edge. Usually you'll want the quietest to be zero,
+  so that it can't be heard outside the shape.
+- **Attenuation distance:** how gradually, in meters, the speaker fades out
+  toward the edge of its shape.
+
+## Playback Settings
+
+**Playback Settings** decides how contributions are played in the mix.
+
+Each row is a track. A track plays an available contribution, then a
+silence, then the next available contribution, and so on. Which
+contributions are available depends on where the listener is and on the
+filters they've chosen. You can have as many tracks as you'd like, so that
+several contributions can be heard at once.
+
+Most track settings are ranges, which allows for some variation: each time,
+Roundware picks a value within the range.
+
+- **Playback Duration:** how long a contribution can play.
+- **Silence Duration:** the gap between contributions.
+- **Fade In Time** and **Fade Out Time:** how long each contribution fades
+  in and out.
+- **Pan Position:** where the contribution sits between left and right.
+- **Only play contributions tagged:** restricts a track to contributions
+  with certain tags.
+- **Repeat Recordings:** whether a contribution can play more than once.
+- **Start With Silence:** begins the track with a silence instead of a
+  contribution.
+- **Fade Out When Filtered:** fades out a playing contribution when it's no
+  longer available, for example because the listener has moved out of
+  range.
+
+## Project-wide settings
+
+Two more settings that affect playback are in **Project Settings**, under
+**Modes**:
+
+- **Playback Ordering:** the order contributions are played in: **Random**,
+  **By Weight**, or **By Likes**.
+- **Repeat mode:** what happens once everything nearby has played. It can
+  play again (**continuous**) or **stop**.
+
+## Audio Lab
+
+**Audio Lab** adds effects to speaker audio, such as echo and reverb, and
+lets you hear the result on any of your speakers.
+
+## More detail
+
+- **Weight** is set on each contribution. See
+  [Managing contributions](/start/managing-contributions/).
+- **Recording input** in Audio Lab sets how participants' microphones are
+  recorded, such as echo cancellation and noise suppression.
+- For more on what plays when, see
+  [How playback works](/concepts/playback/).

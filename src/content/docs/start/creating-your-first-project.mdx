@@ -4,10 +4,86 @@ description: "The New Project wizard and its templates."
 ---
 
 import Video from "../../../components/Video.astro";
+import { Steps } from "@astrojs/starlight/components";
 
 <Video slug="creating-your-first-project" title={"Video 2: Creating your first project"} />
 
-:::note[Text version not written yet]
-A short text version of the video goes here, with a few screenshots, and
-“More detail” for what the video skipped.
-:::
+The quickest way to start a project is the wizard. It walks you through the
+basic setup one step at a time, and by the end your project is ready for its
+first recordings.
+
+You can move back and forth between the steps, and nothing is saved until
+you click **Create Project** at the end. You can also change everything
+later, so the wizard is just a way to get the basics in place.
+
+## Open the wizard
+
+On the Dashboard, open the **Selected project** list and choose
+**New project…** at the bottom. You'll need to be an owner or admin of
+your organization to see it.
+
+## Choose a template
+
+A template gives you a starting point suited to a kind of project. If you're
+not sure, choose **Standard**.
+
+| Template | Made for |
+| --- | --- |
+| **Standard** | A general-purpose project with listening and recording, and no location setup required. |
+| **Sound Walk** | Listeners walk a route and hear the recordings around them, using their phone's location. Participants add sounds tied to places along the way. |
+| **Sound Map** | Listeners explore a map from anywhere, with photos and text alongside the sound. |
+| **Story Collection** | Collecting oral histories and personal stories, with longer recordings. |
+| **Podcast / Radio Show** | Collecting audio from your listeners, with no location required. |
+| **User Feedback** | A kind of digital voicemail box: only your team hears the recordings, and the recorder can sit on your own website. |
+| **Art Installation** | A gallery or museum, with shorter recordings around specific themes. |
+
+## The steps
+
+Which steps you see depends on whether people will listen, record, or both.
+
+<Steps>
+
+1. **Project Basics.** Give your project a name and a short description,
+   set its location on the map, and choose the languages you'll offer.
+   Then decide what people will do: **Listen**, **Speak** (make their own
+   recordings), or both. **Listening Radius (m)** sets how close a listener
+   needs to be to a recording to hear it.
+2. **Playback.** How recordings are chosen and mixed as people listen. The
+   defaults work well for most projects. See [Playback](/start/playback/).
+3. **Content Tags.** Tags describe recordings, and they're grouped into
+   categories, such as Mood or Kind of Sound. Each tag has
+   **Participant text**, which participants see, and a **Short name** for
+   you in the Admin. Your template starts you with a few.
+4. **Filters & Menus.** Which tags listeners can use to filter what they
+   hear, and which ones participants can choose to describe their own
+   recordings. See [Tags and Filters & Menus](/start/tags-filters-and-menus/).
+5. **Speakers.** A layer of continuous audio, such as ambient music or field
+   recordings, that plays beneath the contributions in an area of the map.
+   You can add some now, or choose **Skip speakers — I'll add them later**.
+6. **Recording Embed** (optional). A recorder for your project that you can
+   put on another website. See
+   [Put a recorder on another website](/guides/embed/).
+
+</Steps>
+
+## Create the project
+
+Click **Create Project**. You'll see each part of the project being created,
+and then a list of **Next steps**, such as adding audio, changing the Look &
+Feel, and publishing when you're ready.
+
+## More detail
+
+- **Advanced settings.** Project Basics has **Show advanced settings** for
+  the playback order, what happens once everything nearby has played, how
+  far away a listener can be before they're out of range, and the address
+  used when people share a recording. Playback has its own
+  **Show advanced playback settings**. The playback settings are explained
+  in [Playback](/start/playback/).
+- **Reviewing recordings first.** Under **Recording and listening**, turn on
+  **Review each recording before anyone hears it** if you'd like new
+  contributions to wait for you before they go live. **Max Recording (sec)**
+  sets how long a recording can be.
+- **Legal Agreement:** if people will record, this is the agreement they
+  accept before they do.
+- **Languages** can be added later too. See [Languages](/concepts/languages/).

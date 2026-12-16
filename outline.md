@@ -11,6 +11,10 @@ marked "Not written yet". In git, on GitHub at roundware/roundware-help (private
 Use your own web address, Go back to an earlier version, and Test site,
 live site and versions. All seven video pages show their video.
 
+**Drafted (2026-12-16), for Halsey to edit:** the text versions of the other
+six video pages, written in the style of Halsey's Publishing edit, with the
+Admin's own labels. Publishing is edited (Halsey, 2026-12-16).
+
 **Who it's for:** the people who build and run projects in the Admin.
 Participants get help inside the web app (its Help and Info buttons);
 developers get the API docs, linked from here.

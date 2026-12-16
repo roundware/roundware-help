@@ -4,10 +4,89 @@ description: "Tag categories and tags, and how Filters & Menus offer them to par
 ---
 
 import Video from "../../../components/Video.astro";
+import { Steps } from "@astrojs/starlight/components";
 
 <Video slug="tags-filters-and-menus" title={"Video 3: Tags and Filters & Menus"} />
 
-:::note[Text version not written yet]
-A short text version of the video goes here, with a few screenshots, and
-“More detail” for what the video skipped.
-:::
+Tags are your own metadata for recordings. They add context, such as the
+question a participant is answering or the age range of the person
+speaking. Listeners can then filter what they hear by tags: for example,
+only adults answering question 3.
+
+Tags are grouped into categories. A Sound Walk project, for example, starts
+with **Mood** and **Kind of Sound**.
+
+## Add a question
+
+Questions, or prompts, are at the heart of Roundware: they're what you ask
+participants to respond to when they record. If your project doesn't have
+a category for them yet, add one first.
+
+<Steps>
+
+1. Open **Advanced → Tag Categories** and create a category, such as
+   Question. Categories are shared by all of your organization's projects.
+2. Open **Tags** and click **Create**.
+3. A brand new category isn't on your project's list yet, so turn on
+   **Show all of your organization's categories**. Then choose your new
+   category under **Tag Category**.
+4. Under **Participant text**, write the question as participants will see
+   it. If your project has more than one language, there's a tab for each.
+5. Under **Short name**, give it a name for yourself. This is how the tag is
+   listed in the Admin and in exports; participants don't see it.
+
+</Steps>
+
+Repeat for each question.
+
+## Filters & Menus
+
+**Filters & Menus** decides where participants see your tags and how they
+can use them. It has two tabs, **Speak** and **Listen**, and a preview of
+how each will look in the app, which updates as you fill things in. Changes
+save as you go.
+
+### Speak
+
+These are the questions participants answer before they record.
+
+- Add a category, such as Question, and its tags become the choices. You
+  can change them however you wish.
+- Write a **Question** to guide participants.
+- If you add more than one category, participants choose an answer from
+  each one before recording.
+- Participants usually choose one answer per category. Turn on
+  **Allow several answers** if you'd like them to be able to choose more.
+
+### Listen
+
+These are the filters listeners can use to choose what they hear.
+
+- Add a category, such as Question, so listeners can choose which
+  question's responses to hear, and give it a **Label**.
+- Besides tags, listeners can filter by **Date** (when a recording was made)
+  and by **Description** (words in it). Turn on either one if you'd like
+  to offer it.
+- Starred choices start selected, so they're what plays before a listener
+  chooses anything. Usually you'll want all of them starred, so that
+  everything plays until a listener narrows it down.
+
+## Stopping a tag
+
+On Filters & Menus, you can untick a tag to stop offering it. This doesn't delete the tag, and
+it doesn't change any recordings that already have it.
+
+## More detail
+
+- **Hiding a whole category.** Each category on Filters & Menus has a switch
+  to show or hide it from participants, and you can drag categories to
+  change their order.
+- **Questions that depend on an earlier answer.** On Speak, **Show only
+  after…** lets you ask a question only when a participant has given a
+  certain answer to an earlier one.
+- **Languages.** When your project has more than one language, **Text in**
+  switches the preview and the text you're editing between them.
+- **Starred answers on Speak** start chosen for participants, who can
+  change them.
+- For more on how tags, categories and filters work together, see
+  [Tags, filters and menus](/concepts/tags/).
