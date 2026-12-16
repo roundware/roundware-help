@@ -54,8 +54,31 @@ On **Plan**, press **Switch to** under the plan you want. If your
 organization is already using more than that plan allows, you're told what
 and asked to confirm.
 
-Changing to a smaller plan never deletes anything. But until you're back
-under its limits, you won't be able to add more, and your published projects
-may pause contributions. If you switch away from a paid plan, its extras
-stop working: Custom CSS no longer applies, and “Made with Roundware” shows
-again.
+Changing to a smaller plan doesn't delete anything straight away. But until
+you're back under its limits, you won't be able to add more, and your
+published projects may pause contributions. If you switch away from a paid
+plan, its extras stop working: Custom CSS no longer applies, and “Made with
+Roundware” shows again.
+
+## If you're over a smaller plan's limits
+
+If you move to a plan your organization is over, you have 60 days to get
+back within its limits: delete some projects or media items, export what you
+want to keep, or choose a larger plan. **Plan** shows the date, and the
+owners get emails along the way.
+
+- **After 60 days,** the projects that put you over go offline. They're no
+  longer public, but nothing is deleted.
+- **90 days after that,** the offline projects are deleted for good, with
+  their recordings and files. Owners get emails before then too.
+
+Getting back within the plan's limits at any point before then, by deleting
+or by choosing a larger plan, stops all this, and any offline projects come
+back online.
+
+### Choose which projects stay
+
+While the 60 days run, **Plan** lists your projects and marks the ones that
+would go offline. An owner can tick the projects to keep, most important
+first. The rest are kept by most recent change, as long as they fit the
+plan.
