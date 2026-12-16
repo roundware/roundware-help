@@ -109,7 +109,8 @@ stays, and the rest won't be sent.
   app's date filter uses. It can't be in the future.
 - Bulk uploads don't send [notifications](/guides/notifications/): they're
   your own contributions, not participants'.
-- Every contribution counts toward your [plan's limit](/guides/plan/). If
-  you reach it partway through, the rest won't upload.
+- Every recording, photo and text counts toward your [plan's
+  limit](/guides/plan/) of media items. If you reach it partway through,
+  the rest won't upload.
 - Your sign-in lasts 8 hours. If it runs out during a long upload, sign in
   again when asked, then choose **Retry**.

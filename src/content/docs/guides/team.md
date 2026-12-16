@@ -27,8 +27,10 @@ one.
 ## Invite someone
 
 1. On **Team**, press **Invite Member**.
-2. Type their **Email Address** and choose their role.
-3. Press **Send Invite**.
+2. Type their **Email Address** and choose their **Role**.
+3. For an editor or viewer, choose **All projects**, or **Only these
+   projects:** and tick the ones they should see.
+4. Press **Send Invite**.
 
 They get an email from Roundware with an **Accept Invitation** button. The
 invitation will expire after 7 days.
@@ -38,15 +40,16 @@ invitation will expire after 7 days.
 - If they already have an account (for another organization, say), they
   just accept, and your organization is added to it.
 
-Until they accept, the invitation is listed under **Pending Invitations**.
+Until they accept, the invitation is listed under **Pending Invitations**,
+with their role and projects.
 To cancel one, press its **Revoke invitation** button. To send someone a
 fresh invitation, for example if theirs has expired, revoke the old one (if
 it's still listed) and invite them again.
 
 ## Limit someone to some projects
 
-At first, everyone you invite can see all of your organization's projects.
-To limit an editor or viewer to some of them:
+You can limit an editor or viewer to some projects when you invite them, as
+above, or at any time after they join:
 
 1. On **Team**, press the person's **Project Access** (it says **All
    projects**).
