@@ -5,7 +5,8 @@ covers, and where its material comes from.
 
 **Status (2026-12-15):** the Starlight site is set up here, with a page for
 each ★ (plus Languages and Plan, which the Admin's "?" links need), each
-marked "Not written yet". In git, on GitHub at roundware/roundware-help (private, 2026-12-16); not on Netlify yet.
+marked "Not written yet". In git, on GitHub at roundware/roundware-help (private, 2026-12-16). Live at
+help.roundware.app (Netlify site rwhelp, 2026-12-16), deployed on each push to main.
 
 **Drafted (2026-12-15), for Halsey to edit:** Publishing (video page),
 Use your own web address, Go back to an earlier version, and Test site,
