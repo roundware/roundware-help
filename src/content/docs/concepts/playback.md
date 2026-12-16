@@ -36,17 +36,23 @@ listener has chosen. See [Tags, filters and menus](/concepts/tags/).
 Your project's playback tracks each play one contribution at a time, with a
 silence in between. When a track is ready for the next one, it looks at the
 contributions that are near and match the filters, and chooses the one
-that's been played least. Among those, **Playback Ordering** decides:
-**Random** picks at random, and **By Weight** picks the highest weight
-first.
+that's been played least. Among those, **Playback Ordering** in Project
+Settings decides: **Random** picks at random, **By Weight** picks the
+highest weight first, and **By Likes** picks the most liked first. Each
+listening session can like a contribution once.
 
 - **Repeat Recordings** off: each contribution plays only once while a
   listener is listening.
 - **Repeat Recordings** on: a contribution can play again, but not until
   its **Banned duration** has passed (10 minutes unless you change it).
 - **Only play contributions tagged** limits a track to certain tags.
-- If nothing is available, the track waits, and tries again as soon as the
-  listener moves or changes a filter.
+
+Once every contribution nearby has played and none can play again yet,
+**Repeat Mode** in Project Settings decides what happens. With **Stop**,
+the track waits, and tries again as soon as the listener moves or changes a
+filter. With **Continuous**, the track starts over with the contributions
+nearby, least played first, even if Repeat Recordings is off or their
+Banned duration hasn't passed.
 
 With several tracks, several contributions can be heard at once. Each
 track's ranges for duration, silence, fades and pan position give each
