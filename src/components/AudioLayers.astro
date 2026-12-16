@@ -1,0 +1,181 @@
+---
+// The two kinds of audio on a map, from video 5 (roundware-tutorials,
+// shots/05-playback.mjs, TWO_LAYERS), redrawn to scale with the page.
+// Three steps, on buttons: contributions pop up as pins that sound now and
+// then; speakers appear underneath as shapes that sound all the time; then
+// each speaker's attenuation border, where it starts to fade out.
+// No outside files: it's all drawn here, so the site's CSP needs nothing new.
+
+const PINS: [number, number][] = [
+  [250, 230], [470, 470], [640, 190], [800, 520], [980, 290], [1150, 470], [360, 590], [1240, 210],
+];
+const CIRCLE = { cx: 560, cy: 360, r: 245, inner: 185 };
+const POLY = "M700 230 L1130 170 L1300 430 L1080 660 L690 580 Z";
+const POLY_INNER = "M759 282 L1101 235 L1224 423 L1060 595 L751 531 Z"; // 60px in from POLY
+
+const STEPS = [
+  {
+    id: "contributions",
+    label: "Contributions",
+    text: "Contributions are short recordings, each at a point on the map. Each one plays now and then, when a listener is near it.",
+  },
+  {
+    id: "speakers",
+    label: "Speakers",
+    text: "Speakers are a continuous layer of sound underneath the contributions, each filling an area of the map.",
+  },
+  {
+    id: "border",
+    label: "Attenuation border",
+    text: "Inside each speaker's shape is its attenuation border. Between there and the edge of the shape, the speaker fades out.",
+  },
+];
+---
+
+<figure class="al" data-audio-layers data-step="contributions">
+  <div class="al-scene">
+    <svg viewBox="0 0 1440 760" role="img" aria-labelledby="al-text">
+      <defs>
+        <filter id="al-soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="26" /></filter>
+      </defs>
+      <rect class="al-ground" width="1440" height="760" rx="22" />
+      <g class="al-streets">
+        <rect class="park" x="1250" y="490" width="170" height="250" rx="6" />
+        <rect class="park" x="40" y="30" width="200" height="140" rx="6" />
+        <path class="river" d="M-40 420 C 160 400, 240 560, 420 600 S 760 640, 900 800" />
+        <path d="M-20 180 H 1460" /><path d="M-20 500 H 1460" />
+        <path d="M300 -20 V 780" /><path d="M960 -20 V 780" />
+        <path class="thin" d="M-20 340 H 1460" /><path class="thin" d="M-20 660 H 1460" />
+        <path class="thin" d="M140 -20 V 780" /><path class="thin" d="M620 -20 V 780" />
+        <path class="thin" d="M1200 -20 V 780" /><path class="thin" d="M1440 -20 V 780" />
+        <path class="thin" d="M960 180 L 1460 -60" />
+      </g>
+      <g class="al-spk">
+        <circle class="edge" cx={CIRCLE.cx} cy={CIRCLE.cy} r={CIRCLE.r} />
+        <circle class="core" cx={CIRCLE.cx} cy={CIRCLE.cy} r={CIRCLE.inner + 20} filter="url(#al-soft)" />
+        <circle class="att" cx={CIRCLE.cx} cy={CIRCLE.cy} r={CIRCLE.inner} />
+      </g>
+      <g class="al-spk b">
+        <path class="edge" d={POLY} />
+        <path class="core" d={POLY_INNER} filter="url(#al-soft)" />
+        <path class="att" d={POLY_INNER} />
+      </g>
+      <g class="al-pins">
+        {PINS.map(([x, y], i) => (
+          <g transform={`translate(${x} ${y})`}>
+            <g class="al-pin" style={`--d:${i * 140}ms; --p:${((i * 1.37) % 4).toFixed(2)}s`}>
+              <ellipse class="ring" cx="0" cy="-2" rx="40" ry="16" />
+              <path
+                d="M0 -2 C0 -2 -16 -21 -16 -33 A16 16 0 1 1 16 -33 C16 -21 0 -2 0 -2 Z"
+                fill="#4a7fd4"
+                stroke="#fff"
+                stroke-width="2.5"
+              />
+              <circle cx="0" cy="-33" r="6" fill="#fff" />
+            </g>
+          </g>
+        ))}
+      </g>
+    </svg>
+    <div class="al-tag c"><b>Contributions</b><span>short clips, each at a point</span></div>
+    <div class="al-tag s"><b>Speakers</b><span>a continuous layer underneath</span></div>
+    <div class="al-tag a"><b>Attenuation border</b><span>fades out from here to the edge</span></div>
+  </div>
+  <div class="al-controls" role="group" aria-label="Show">
+    {STEPS.map((s, i) => (
+      <button type="button" data-go={s.id} aria-pressed={i === 0 ? "true" : "false"}>
+        {s.label}
+      </button>
+    ))}
+  </div>
+  <figcaption id="al-text" aria-live="polite">
+    {STEPS.map((s, i) => (
+      <span data-text={s.id} hidden={i !== 0}>{s.text}</span>
+    ))}
+  </figcaption>
+</figure>
+
+<style>
+  .al { margin: 1.5rem 0; }
+  .al-scene { position: relative; container-type: inline-size; border-radius: 0.75rem; overflow: hidden; }
+  .al-scene svg { display: block; width: 100%; height: auto; }
+  .al-ground { fill: #1b2948; }
+  .al-streets path { fill: none; stroke: rgba(157, 185, 234, 0.12); stroke-width: 12; stroke-linecap: round; }
+  .al-streets path.thin { stroke-width: 5; stroke: rgba(157, 185, 234, 0.08); }
+  .al-streets path.river { stroke: rgba(40, 70, 120, 0.55); stroke-width: 48; }
+  .al-streets rect.park { fill: rgba(110, 160, 130, 0.1); }
+
+  /* Speakers: hidden on the first step, then breathing; on the last step, a
+     soft core and the attenuation border marching round. */
+  .al-spk { opacity: 0; transform: scale(0.92); transform-origin: center; transform-box: fill-box;
+    transition: opacity 1100ms ease, transform 1100ms ease; }
+  .al-spk .edge { fill: rgba(157, 185, 234, 0.2); stroke: rgba(157, 185, 234, 0.7); stroke-width: 3;
+    stroke-linejoin: round; transition: fill 1200ms ease; }
+  .al-spk .core { fill: rgba(157, 185, 234, 0.3); opacity: 0; transition: opacity 1200ms ease; }
+  .al-spk .att { fill: none; stroke: rgba(255, 255, 255, 0.85); stroke-width: 3; stroke-dasharray: 9 10;
+    stroke-linejoin: round; opacity: 0; transition: opacity 900ms ease 300ms; }
+  .al:not([data-step="contributions"]) .al-spk { opacity: 1; transform: none; animation: al-breathe 4.5s ease-in-out 1.2s infinite; }
+  .al:not([data-step="contributions"]) .al-spk.b { animation-delay: 2.6s; }
+  .al[data-step="border"] .al-spk .edge { fill: rgba(157, 185, 234, 0.06); }
+  .al[data-step="border"] .al-spk .core { opacity: 1; }
+  .al[data-step="border"] .al-spk .att { opacity: 1; animation: al-march 1.6s linear infinite; }
+  @keyframes al-breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.62; } }
+  @keyframes al-march { to { stroke-dashoffset: -38; } }
+
+  /* Contributions: pins pop up once the figure is in view, then sound now
+     and then; they step aside for the attenuation border. */
+  .al-pins { transition: opacity 900ms ease; }
+  .al[data-step="border"] .al-pins { opacity: 0; }
+  .al-pin { opacity: 0; transform: scale(0); transform-box: fill-box; transform-origin: 50% 100%; }
+  .al.go .al-pin { animation: al-pop 520ms cubic-bezier(0.3, 1.6, 0.5, 1) var(--d) forwards; }
+  .al-pin path, .al-pin circle { filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.35)); }
+  .al-pin .ring { fill: none; stroke: #7aa6ee; stroke-width: 3; opacity: 0;
+    transform-box: fill-box; transform-origin: center; }
+  .al.go .al-pin .ring { animation: al-sound 4s ease-out calc(var(--d) + 700ms + var(--p)) infinite; }
+  @keyframes al-pop { from { opacity: 0; transform: scale(0); } to { opacity: 1; transform: scale(1); } }
+  @keyframes al-sound { 0% { opacity: 0.95; transform: scale(0.35); } 30% { opacity: 0; transform: scale(1.9); } 100% { opacity: 0; } }
+
+  /* Labels, sized with the scene. */
+  .al-tag { position: absolute; background: #16213a; color: #fff; border-radius: 0.5rem;
+    padding: 1cqw 1.6cqw; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); opacity: 0; transform: translateY(6px);
+    transition: opacity 600ms ease, transform 600ms ease; white-space: nowrap; line-height: 1.25; }
+  .al-tag b { display: block; font-size: max(12px, 2.2cqw); font-weight: 500; }
+  .al-tag span { display: block; font-size: max(10px, 1.5cqw); color: #c8d6f0; margin-top: 0.2em; font-weight: 300; }
+  .al-tag.c { right: 2.5cqw; top: 2.5cqw; border-left: 5px solid #4a7fd4; }
+  .al-tag.s { left: 2.5cqw; bottom: 2.5cqw; border-left: 5px solid #9db9ea; }
+  .al-tag.a { right: 2.5cqw; top: 2.5cqw; border-left: 5px dashed #fff; }
+  .al[data-step="contributions"] .al-tag.c,
+  .al[data-step="speakers"] .al-tag.c,
+  .al:not([data-step="contributions"]) .al-tag.s,
+  .al[data-step="border"] .al-tag.a { opacity: 1; transform: none; transition-delay: 500ms; }
+
+  .al-controls { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+  .al-controls button { font: inherit; font-size: var(--sl-text-sm); padding: 0.35rem 0.9rem; cursor: pointer;
+    border-radius: 999px; border: 1px solid var(--sl-color-gray-4); background: transparent; color: var(--sl-color-white); }
+  .al-controls button[aria-pressed="true"] { background: var(--sl-color-accent); border-color: var(--sl-color-accent);
+    color: var(--sl-color-black); }
+  .al figcaption { margin-top: 0.5rem; color: var(--sl-color-gray-2); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .al *, .al-pin { animation: none !important; transition: none !important; }
+    .al-pin { opacity: 1; transform: none; }
+  }
+</style>
+
+<script>
+  for (const fig of document.querySelectorAll<HTMLElement>("[data-audio-layers]")) {
+    const show = (id: string) => {
+      fig.dataset.step = id;
+      for (const b of fig.querySelectorAll<HTMLButtonElement>("[data-go]")) b.setAttribute("aria-pressed", String(b.dataset.go === id));
+      for (const t of fig.querySelectorAll<HTMLElement>("[data-text]")) t.hidden = t.dataset.text !== id;
+    };
+    fig.addEventListener("click", (e) => {
+      const id = (e.target as HTMLElement).closest<HTMLButtonElement>("[data-go]")?.dataset.go;
+      if (id) show(id);
+    });
+    // The pins pop up when the figure first comes into view.
+    new IntersectionObserver((entries, io) => {
+      if (entries.some((e) => e.isIntersecting)) { fig.classList.add("go"); io.disconnect(); }
+    }, { threshold: 0.4 }).observe(fig);
+  }
+</script>

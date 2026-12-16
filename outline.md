@@ -16,6 +16,11 @@ live site and versions. All seven video pages show their video.
 six video pages, written in the style of Halsey's Publishing edit, with the
 Admin's own labels. Publishing is edited (Halsey, 2026-12-16).
 
+**Drafted (2026-12-16), for Halsey to edit:** all of How Roundware works.
+Contributions and speakers is now Audio types (/concepts/audio-types; the old
+address redirects), with video 5's two-kinds-of-audio scene as a live,
+step-through animation (src/components/AudioLayers.astro).
+
 **Who it's for:** the people who build and run projects in the Admin.
 Participants get help inside the web app (its Help and Info buttons);
 developers get the API docs, linked from here.
@@ -57,7 +62,7 @@ diagram where one helps (like video 5's).
 
 - ★ **How a project fits together** `/concepts/projects`: organizations,
   projects, the web app participants use, the Admin, and the API.
-- ★ **Contributions and speakers** `/concepts/contributions-and-speakers`:
+- ★ **Audio types** `/concepts/audio-types` (was Contributions and speakers):
   the two kinds of audio, and how each is heard.
 - ★ **Tags, filters and menus** `/concepts/tags`: tag categories, tags,
   and how Filters & Menus turn them into the questions participants answer

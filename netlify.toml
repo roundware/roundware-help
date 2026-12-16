@@ -15,3 +15,14 @@
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
     Strict-Transport-Security = "max-age=31536000"
     X-Frame-Options = "DENY"
+
+# Pages that moved. Keep these: the old addresses may be bookmarked or linked.
+[[redirects]]
+  from = "/concepts/contributions-and-speakers/*"
+  to = "/concepts/audio-types/"
+  status = 301
+
+[[redirects]]
+  from = "/concepts/contributions-and-speakers"
+  to = "/concepts/audio-types/"
+  status = 301

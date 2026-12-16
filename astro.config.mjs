@@ -29,7 +29,7 @@ export default defineConfig({
           label: "How Roundware works",
           items: [
             "concepts/projects",
-            "concepts/contributions-and-speakers",
+            "concepts/audio-types",
             "concepts/tags",
             "concepts/playback",
             "concepts/test-and-live",

@@ -1,0 +1,61 @@
+---
+title: "Audio types"
+description: "Contributions and speakers: the two types of audio in a project, and how each is heard."
+---
+
+import AudioLayers from "../../../components/AudioLayers.astro";
+
+A Roundware project has two types of audio: **contributions** and
+**speakers**. They're heard in different ways, and together they make up
+what a listener hears as they move around.
+
+<AudioLayers />
+
+## Contributions
+
+Contributions are short pieces of media, each at a point on the map. Most
+are audio recordings, and photos or text can be bundled with a recording.
+Participants make them in your app, or you can add them yourself in the
+Admin, one at a time or many at once with Bulk upload.
+
+A contribution can be heard when a listener is near it. Your project's
+playback tracks play the contributions that are near, one after another
+with a silence in between, so each one comes and goes. With more than one
+track, several can be heard at once. Listeners can also narrow down which
+ones they hear with the filters you offer.
+
+You manage them under **Contributions**. See
+[Managing contributions](/start/managing-contributions/).
+
+## Speakers
+
+A speaker is an audio file and a shape drawn on the map. Its audio plays
+all the time, as a continuous layer underneath the contributions, while a
+listener is inside its shape. It's usually music, ambient sound or field
+recordings.
+
+How loud a speaker is depends on where the listener is. Inside its
+attenuation border, it plays at full volume. Between the attenuation border
+and the edge of the shape, it fades down to its lowest volume, which is
+usually silence. A speaker can also play everywhere, with no shape at all.
+
+You manage them under **Speakers**, and you can add effects to their audio
+in **Audio Lab**. See [Playback](/start/playback/).
+
+## Side by side
+
+| | Contributions | Speakers |
+| --- | --- | --- |
+| **On the map** | A point | A shape, or everywhere |
+| **When it's heard** | Now and then, when a listener is near | All the time, while a listener is inside the shape |
+| **Usually** | Voices: short recordings | Music, ambient sound or field recordings |
+| **Made by** | Participants in the app, or you in the Admin | You in the Admin |
+| **Settings that shape it** | Playback Settings, and the filters listeners choose | Its own Volume Range and Attenuation distance |
+
+## More detail
+
+- **What plays when** is explained in more depth in
+  [How playback works](/concepts/playback/).
+- **Speakers can play everywhere.** Tick **Plays everywhere** for a speaker
+  that should be heard wherever the listener is, such as music for a project
+  that isn't tied to a place.
