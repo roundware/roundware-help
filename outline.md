@@ -144,6 +144,14 @@ Languages) · Organization (Team, Settings, Plan)
 
 ## Help in the Admin
 
+**Built (2026-12-16, admin `dev`):** the "?" went in the top bar rather
+than beside each title (the Admin's pages don't show their title there),
+and opens the help for whichever page is open. The map is
+`src/utilities/help.ts`; `npm run check:help` checks it covers every menu
+page and that each address is live. The "Learn more" links are a "?"
+beside each card's title. Help is in the menu. Not yet: videos on empty
+pages.
+
 **"?" beside each page title**, linking to its help. One map in the
 Admin's code, page → help address, with a test that every page has one.
 Until the page-by-page section exists, each points at the nearest video or
